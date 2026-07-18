@@ -1,0 +1,28 @@
+msg_id,chat_id,chat_type,chat_name,sender_id,sender_name,content,timestamp
+g1,project_team@chatroom,group,项目讨论组,u_zhangsan,张三,大家下周的评审会定在周三上午10点会议室A,2026-07-15 14:00:00
+g2,project_team@chatroom,group,项目讨论组,u_lisi,李四,收到 我把需求文档整理一下发群里,2026-07-15 14:02:00
+g3,project_team@chatroom,group,项目讨论组,u_wangwu,王五,评审材料记得提前一天发给所有参会人,2026-07-15 14:05:00
+g4,project_team@chatroom,group,项目讨论组,u_zhangsan,张三,好的 王五负责前端部分 我负责后端联调,2026-07-15 14:08:00
+g5,project_team@chatroom,group,项目讨论组,u_lisi,李四,接口契约我今晚出 明天上午对齐,2026-07-15 14:12:00
+g6,project_team@chatroom,group,项目讨论组,u_wangwu,王五,前端那边用了新的图表库 性能不错,2026-07-15 14:18:00
+g7,project_team@chatroom,group,项目讨论组,u_zhangsan,张三,那太好了 正好可视化这一块之前一直卡,2026-07-15 14:22:00
+g8,project_team@chatroom,group,项目讨论组,u_lisi,李四,环境我下午部署一下 测试服,2026-07-15 14:25:00
+g9,project_team@chatroom,group,项目讨论组,u_wangwu,王五,我先撤了 有问题群里喊我,2026-07-15 14:30:00
+g10,project_team@chatroom,group,项目讨论组,u_zhangsan,张三,线上有个告警 内存占用偏高 我排查下,2026-07-15 16:05:00
+g11,project_team@chatroom,group,项目讨论组,u_lisi,李四,是订单服务的缓存没释放 我上周提过,2026-07-15 16:10:00
+g12,project_team@chatroom,group,项目讨论组,u_zhangsan,张三,对 那个定时任务 把过期key清掉就行,2026-07-15 16:15:00
+g13,project_team@chatroom,group,项目讨论组,u_lisi,李四,好 我发个热修复 先止血,2026-07-15 16:20:00
+g14,project_team@chatroom,group,项目讨论组,u_zhangsan,张三,辛苦 周三评审前务必稳定,2026-07-15 16:25:00
+p1,wang_boss,personal,王老板,u_me,我,老板 这个月的知识库项目进度到哪了,2026-07-15 18:00:00
+p2,wang_boss,personal,王老板,boss,王老板,我没看到周报 你整理一份发我,2026-07-15 18:03:00
+p3,wang_boss,personal,王老板,u_me,我,好的 今天下班前发您,2026-07-15 18:05:00
+p4,wang_boss,personal,王老板,boss,王老板,顺便把检索准确率的数据也带上 老板们关心这个,2026-07-15 18:08:00
+p5,wang_boss,personal,王老板,u_me,我,明白 混合检索上线后准确率从72提到88,2026-07-15 18:12:00
+p6,wang_boss,personal,王老板,boss,王老板,不错 周五例会上讲一下,2026-07-15 18:15:00
+f1,filehelper,filehelper,文件传输助手,u_me,我,需求评审checklist 第一是接口契约 第二是测试用例 第三是上线方案,2026-07-15 22:00:00
+f2,filehelper,filehelper,文件传输助手,u_me,我,记得给王老板发周报 截止今晚,2026-07-15 22:02:00
+f3,filehelper,filehelper,文件传输助手,u_me,我,知识中台架构图v3,2026-07-15 22:05:00
+g15,project_team@chatroom,group,项目讨论组,u_wangwu,王五,评审材料发出来了 大家看一下,2026-07-16 09:30:00
+g16,project_team@chatroom,group,项目讨论组,u_zhangsan,张三,看了 没问题 周三按这个走,2026-07-16 09:35:00
+g17,project_team@chatroom,group,项目讨论组,u_lisi,李四,接口契约我也更新到v2了,2026-07-16 09:40:00
+g18,project_team@chatroom,group,项目讨论组,u_wangwu,王五,完美 那周三见,2026-07-16 09:45:00
